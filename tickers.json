@@ -383,5 +383,10 @@
   "code": "NET",
   "name": "클라우드플레어",
   "watch": true
+ },
+ {
+  "code": "010140",
+  "name": "삼성중공업",
+  "watch": true
  }
 ]
