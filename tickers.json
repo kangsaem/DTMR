@@ -388,5 +388,10 @@
   "code": "010140",
   "name": "삼성중공업",
   "watch": true
+ },
+ {
+  "code": "KNOP",
+  "name": "KNOT Offshore Partners Common Units",
+  "watch": true
  }
 ]
