@@ -408,5 +408,20 @@
   "code": "271560",
   "name": "오리온",
   "watch": true
+ },
+ {
+  "code": "GOOGL",
+  "name": "알파벳 Class A",
+  "watch": true
+ },
+ {
+  "code": "052400",
+  "name": "코나아이",
+  "watch": true
+ },
+ {
+  "code": "494120",
+  "name": "큐리오시스",
+  "watch": true
  }
 ]
