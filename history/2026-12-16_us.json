@@ -1,0 +1,1352 @@
+{
+"format": 1,
+"logic": "v1",
+"date": "2026-12-16",
+"session": "us",
+"time": "2026-12-16 07:12",
+"market": {
+"risk": {
+"score": 1,
+"total": 6,
+"label": "낮음"
+},
+"bottom": {
+"score": 1,
+"total": 6,
+"label": "신호 약함"
+}
+},
+"items": [
+{
+"code": "0167A0",
+"name": "SOL AI반도체TOP2플러스",
+"watch": false,
+"asof": "2026-12-15",
+"close": 11755.0,
+"rsi": 42.9,
+"disp": 86.0,
+"rs60": -6.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "379810.KS",
+"name": "KODEX 미국나스닥100",
+"watch": true,
+"asof": "2026-12-15",
+"close": 23220.0,
+"rsi": 43.3,
+"disp": 93.8,
+"rs60": 13.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "474800.KS",
+"name": "KIWOOM 미국원유에너지기업",
+"watch": false,
+"asof": "2026-12-15",
+"close": 13935.0,
+"rsi": 32.3,
+"disp": 90.7,
+"rs60": 11.2,
+"groups": [
+{
+"g": "하락",
+"s": 0,
+"why": [
+"싸지만 아직 하락 중 · 장기 추세도 하락"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "271060.KS",
+"name": "KODEX 3대농산물선물(H)",
+"watch": false,
+"asof": "2026-12-15",
+"close": 7635.0,
+"rsi": 33.9,
+"disp": 95.8,
+"rs60": 9.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "487240",
+"name": "KODEX AI전력핵심설비",
+"watch": false,
+"asof": "2026-12-15",
+"close": 26160.0,
+"rsi": 52.3,
+"disp": 101.6,
+"rs60": -0.3,
+"groups": [],
+"rng": {}
+},
+{
+"code": "453950.KS",
+"name": "TIGER TSMC파운드리밸류체인",
+"watch": false,
+"asof": "2026-12-15",
+"close": 24100.0,
+"rsi": 41.0,
+"disp": 86.3,
+"rs60": 4.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "160580.KS",
+"name": "TIGER 구리실물",
+"watch": false,
+"asof": "2026-12-15",
+"close": 12740.0,
+"rsi": 29.4,
+"disp": 86.7,
+"rs60": 5.3,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"반등 신호",
+"싼 조건 3개 모두"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 15861.3,
+"hi": 15940.925,
+"lo_open": false,
+"hi_open": false
+}
+}
+},
+{
+"code": "438080.KS",
+"name": "ACE 미국S&P500미국채혼합50액티브",
+"watch": true,
+"asof": "2026-12-15",
+"close": 13200.0,
+"rsi": 45.4,
+"disp": 98.1,
+"rs60": 20.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "HSHP",
+"name": "히말라야 쉬핑",
+"watch": false,
+"asof": "2026-12-15",
+"close": 14.89,
+"rsi": 37.4,
+"disp": 91.8,
+"rs60": -9.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "PSX",
+"name": "필립스 66",
+"watch": false,
+"asof": "2026-12-15",
+"close": 229.95,
+"rsi": 31.8,
+"disp": 87.7,
+"rs60": -0.9,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 160.965,
+"hi": 294.9109,
+"lo_open": true,
+"hi_open": false
+}
+}
+},
+{
+"code": "TDW",
+"name": "타이드워터",
+"watch": false,
+"asof": "2026-12-15",
+"close": 67.91,
+"rsi": 38.5,
+"disp": 86.8,
+"rs60": -9.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "MPC",
+"name": "매러선 페트롤리엄",
+"watch": false,
+"asof": "2026-12-15",
+"close": 335.3,
+"rsi": 30.1,
+"disp": 82.1,
+"rs60": -5.5,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 234.71,
+"hi": 435.89,
+"lo_open": true,
+"hi_open": true
+}
+}
+},
+{
+"code": "WEAT",
+"name": "Teucrium Wheat Fund",
+"watch": false,
+"asof": "2026-12-15",
+"close": 20.36,
+"rsi": 29.3,
+"disp": 91.5,
+"rs60": -11.4,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 1,
+"why": [
+"반등 신호"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 20.9454,
+"hi": 23.694,
+"lo_open": false,
+"hi_open": false
+}
+}
+},
+{
+"code": "KURA",
+"name": "쿠라 온콜로지",
+"watch": false,
+"asof": "2026-12-15",
+"close": 6.62,
+"rsi": 34.4,
+"disp": 76.7,
+"rs60": -31.7,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"반등 신호",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 5.0808,
+"hi": 8.606,
+"lo_open": false,
+"hi_open": true
+}
+}
+},
+{
+"code": "360750.KS",
+"name": "TIGER 미국S&P500",
+"watch": true,
+"asof": "2026-12-15",
+"close": 23460.0,
+"rsi": 38.0,
+"disp": 94.8,
+"rs60": 16.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "284430",
+"name": "KODEX 200미국채혼합50",
+"watch": false,
+"asof": "2026-12-15",
+"close": 17445.0,
+"rsi": 45.3,
+"disp": 96.6,
+"rs60": 11.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "091170",
+"name": "KODEX 은행",
+"watch": false,
+"asof": "2026-12-15",
+"close": 12995.0,
+"rsi": 30.4,
+"disp": 90.1,
+"rs60": 3.7,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 12865.05,
+"hi": 16893.5,
+"lo_open": false,
+"hi_open": true
+}
+}
+},
+{
+"code": "140700",
+"name": "KODEX 보험",
+"watch": false,
+"asof": "2026-12-15",
+"close": 16580.0,
+"rsi": 38.5,
+"disp": 91.2,
+"rs60": 4.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "228790",
+"name": "TIGER 화장품",
+"watch": false,
+"asof": "2026-12-15",
+"close": 4015.0,
+"rsi": 60.3,
+"disp": 107.2,
+"rs60": 17.7,
+"groups": [
+{
+"g": "보유·순항",
+"s": 0,
+"why": [
+"일·주·월 정배열 — 추세 순항"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "0162Z0",
+"name": "RISE 삼성전자SK하이닉스채권혼합50",
+"watch": false,
+"asof": "2026-12-15",
+"close": 11195.0,
+"rsi": 42.8,
+"disp": 94.2,
+"rs60": 9.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "093370",
+"name": "후성",
+"watch": false,
+"asof": "2026-12-15",
+"close": 9400.0,
+"rsi": 49.7,
+"disp": 92.2,
+"rs60": -10.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "023160",
+"name": "태광",
+"watch": false,
+"asof": "2026-12-15",
+"close": 24500.0,
+"rsi": 57.6,
+"disp": 101.9,
+"rs60": 21.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "417200",
+"name": "LS머트리얼즈",
+"watch": false,
+"asof": "2026-12-15",
+"close": 10470.0,
+"rsi": 50.3,
+"disp": 92.2,
+"rs60": 7.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "096770",
+"name": "SK이노베이션",
+"watch": false,
+"asof": "2026-12-15",
+"close": 92000.0,
+"rsi": 34.3,
+"disp": 77.3,
+"rs60": -7.4,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 79120.0,
+"hi": 119600.0,
+"lo_open": false,
+"hi_open": true
+}
+}
+},
+{
+"code": "373220",
+"name": "LG에너지솔루션",
+"watch": false,
+"asof": "2026-12-15",
+"close": 346500.0,
+"rsi": 58.4,
+"disp": 99.4,
+"rs60": 20.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "HUN",
+"name": "헌츠맨",
+"watch": true,
+"asof": "2026-12-15",
+"close": 7.4,
+"rsi": 30.3,
+"disp": 83.1,
+"rs60": -5.3,
+"groups": [],
+"rng": {}
+},
+{
+"code": "MTRN",
+"name": "마테리언",
+"watch": true,
+"asof": "2026-12-15",
+"close": 198.08,
+"rsi": 46.5,
+"disp": 89.9,
+"rs60": -11.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "ELMT",
+"name": "엘멧 그룹",
+"watch": false,
+"asof": "2026-12-15",
+"close": 19.16,
+"rsi": 51.3,
+"disp": 96.2,
+"rs60": -1.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "BORR",
+"name": "보르 드릴링",
+"watch": false,
+"asof": "2026-12-15",
+"close": 4.38,
+"rsi": 56.8,
+"disp": 108.3,
+"rs60": 10.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "CF",
+"name": "CF 인더스트리스 홀딩스",
+"watch": false,
+"asof": "2026-12-15",
+"close": 106.04,
+"rsi": 30.4,
+"disp": 90.1,
+"rs60": -2.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "XOM",
+"name": "엑슨모빌 홀딩스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 146.63,
+"rsi": 24.9,
+"disp": 87.2,
+"rs60": 3.8,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 102.641,
+"hi": 189.5193,
+"lo_open": true,
+"hi_open": false
+}
+}
+},
+{
+"code": "CVX",
+"name": "셰브론",
+"watch": false,
+"asof": "2026-12-15",
+"close": 191.42,
+"rsi": 24.6,
+"disp": 88.7,
+"rs60": 5.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "SDRL",
+"name": "시드릴",
+"watch": false,
+"asof": "2026-12-15",
+"close": 40.27,
+"rsi": 40.5,
+"disp": 90.0,
+"rs60": -2.3,
+"groups": [],
+"rng": {}
+},
+{
+"code": "NE",
+"name": "노블",
+"watch": true,
+"asof": "2026-12-15",
+"close": 38.77,
+"rsi": 43.5,
+"disp": 92.7,
+"rs60": -1.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "RIG",
+"name": "트랜스오션",
+"watch": true,
+"asof": "2026-12-15",
+"close": 4.36,
+"rsi": 34.3,
+"disp": 80.8,
+"rs60": -8.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "BTU",
+"name": "피바디 에너지",
+"watch": true,
+"asof": "2026-12-15",
+"close": 14.54,
+"rsi": 32.4,
+"disp": 75.3,
+"rs60": -30.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "GNK",
+"name": "젠코 시핑 & 트레이딩",
+"watch": true,
+"asof": "2026-12-15",
+"close": 21.85,
+"rsi": 31.7,
+"disp": 87.9,
+"rs60": -10.3,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 18.9549,
+"hi": 28.405,
+"lo_open": false,
+"hi_open": true
+}
+}
+},
+{
+"code": "VLO",
+"name": "발레로 에너지",
+"watch": false,
+"asof": "2026-12-15",
+"close": 327.2,
+"rsi": 35.1,
+"disp": 86.3,
+"rs60": -5.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "AMR",
+"name": "알파 메탈러지컬 리소시스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 130.15,
+"rsi": 38.2,
+"disp": 85.3,
+"rs60": -14.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "HCC",
+"name": "워리어 멧 콜",
+"watch": true,
+"asof": "2026-12-15",
+"close": 78.53,
+"rsi": 41.4,
+"disp": 93.2,
+"rs60": -0.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "489250",
+"name": "KODEX 미국배당다우존스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 12430.0,
+"rsi": 37.2,
+"disp": 98.2,
+"rs60": 23.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "STX",
+"name": "씨게이트",
+"watch": false,
+"asof": "2026-12-15",
+"close": 510.69,
+"rsi": 44.6,
+"disp": 86.1,
+"rs60": -30.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "WDC",
+"name": "웨스턴 디지털",
+"watch": true,
+"asof": "2026-12-15",
+"close": 313.16,
+"rsi": 49.9,
+"disp": 95.1,
+"rs60": -18.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "LEN",
+"name": "레나 Class A",
+"watch": true,
+"asof": "2026-12-15",
+"close": 71.46,
+"rsi": 32.6,
+"disp": 87.7,
+"rs60": 2.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "OXY",
+"name": "옥시덴털 페트롤리움",
+"watch": false,
+"asof": "2026-12-15",
+"close": 47.85,
+"rsi": 21.5,
+"disp": 83.0,
+"rs60": -5.2,
+"groups": [
+{
+"g": "하락",
+"s": 0,
+"why": [
+"싸지만 아직 하락 중 · 장기 추세도 하락"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "BE",
+"name": "블룸 에너지",
+"watch": true,
+"asof": "2026-12-15",
+"close": 178.16,
+"rsi": 44.9,
+"disp": 86.3,
+"rs60": -23.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "SLB",
+"name": "SLB",
+"watch": true,
+"asof": "2026-12-15",
+"close": 41.79,
+"rsi": 26.6,
+"disp": 84.6,
+"rs60": -8.0,
+"groups": [
+{
+"g": "하락",
+"s": 0,
+"why": [
+"싸지만 아직 하락 중 · 장기 추세도 하락"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "NFGC",
+"name": "뉴 파운드 골드",
+"watch": true,
+"asof": "2026-12-15",
+"close": 1.2,
+"rsi": 36.7,
+"disp": 80.8,
+"rs60": -20.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "TS",
+"name": "테나리스 ADR",
+"watch": false,
+"asof": "2026-12-15",
+"close": 56.37,
+"rsi": 44.9,
+"disp": 97.0,
+"rs60": 11.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "HII",
+"name": "헌팅턴 잉걸스 인더스트리즈",
+"watch": false,
+"asof": "2026-12-15",
+"close": 297.95,
+"rsi": 47.1,
+"disp": 102.0,
+"rs60": 19.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "NOV",
+"name": "NOV",
+"watch": true,
+"asof": "2026-12-15",
+"close": 16.36,
+"rsi": 36.9,
+"disp": 90.4,
+"rs60": -7.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "BKR",
+"name": "베이커 휴즈",
+"watch": true,
+"asof": "2026-12-15",
+"close": 43.62,
+"rsi": 32.0,
+"disp": 85.7,
+"rs60": -13.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "WFRD",
+"name": "웨더포드 인터네셔널",
+"watch": true,
+"asof": "2026-12-15",
+"close": 75.27,
+"rsi": 40.6,
+"disp": 92.7,
+"rs60": 2.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "FTI",
+"name": "테크닙FMC",
+"watch": false,
+"asof": "2026-12-15",
+"close": 57.25,
+"rsi": 33.4,
+"disp": 88.2,
+"rs60": -8.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "AXSM",
+"name": "액섬 테라퓨틱스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 150.33,
+"rsi": 53.5,
+"disp": 101.5,
+"rs60": -15.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "MDGL",
+"name": "매드리갈 파마슈티컬스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 455.69,
+"rsi": 55.0,
+"disp": 103.8,
+"rs60": -1.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "005930",
+"name": "삼성전자",
+"watch": true,
+"asof": "2026-12-15",
+"close": 172000.0,
+"rsi": 37.9,
+"disp": 83.3,
+"rs60": -6.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "000660",
+"name": "SK하이닉스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 1150000.0,
+"rsi": 43.6,
+"disp": 89.4,
+"rs60": -9.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "411060",
+"name": "ACE KRX금현물",
+"watch": true,
+"asof": "2026-12-15",
+"close": 22295.0,
+"rsi": 47.6,
+"disp": 95.5,
+"rs60": 9.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "280360",
+"name": "롯데웰푸드",
+"watch": true,
+"asof": "2026-12-15",
+"close": 146900.0,
+"rsi": 63.7,
+"disp": 114.8,
+"rs60": 37.4,
+"groups": [
+{
+"g": "보유·순항",
+"s": 0,
+"why": [
+"일·주·월 정배열 — 추세 순항"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "003230",
+"name": "삼양식품",
+"watch": true,
+"asof": "2026-12-15",
+"close": 1200000.0,
+"rsi": 43.1,
+"disp": 98.5,
+"rs60": 20.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "KYTX",
+"name": "카이버나 테라퓨틱스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 4.62,
+"rsi": 46.8,
+"disp": 89.3,
+"rs60": -23.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "LEU",
+"name": "센트러스 에너지",
+"watch": true,
+"asof": "2026-12-15",
+"close": 69.77,
+"rsi": 33.1,
+"disp": 68.9,
+"rs60": -43.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "CCJ",
+"name": "카메코",
+"watch": true,
+"asof": "2026-12-15",
+"close": 63.81,
+"rsi": 41.6,
+"disp": 87.5,
+"rs60": -20.3,
+"groups": [],
+"rng": {}
+},
+{
+"code": "VNOM",
+"name": "Viper Energy Inc",
+"watch": true,
+"asof": "2026-12-15",
+"close": 38.0,
+"rsi": 31.2,
+"disp": 89.2,
+"rs60": 2.3,
+"groups": [],
+"rng": {}
+},
+{
+"code": "XLP",
+"name": "State Street Consumer Staples Sel Sect SPDR ETF",
+"watch": true,
+"asof": "2026-12-15",
+"close": 87.9,
+"rsi": 37.8,
+"disp": 98.5,
+"rs60": 18.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "AVGO",
+"name": "브로드컴",
+"watch": true,
+"asof": "2026-12-15",
+"close": 349.95,
+"rsi": 57.0,
+"disp": 104.7,
+"rs60": 7.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "CAT",
+"name": "캐터필러",
+"watch": true,
+"asof": "2026-12-15",
+"close": 528.5,
+"rsi": 35.9,
+"disp": 83.5,
+"rs60": -24.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "DELL",
+"name": "델테크놀로지",
+"watch": true,
+"asof": "2026-12-15",
+"close": 298.3,
+"rsi": 39.3,
+"disp": 74.7,
+"rs60": -36.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "GEV",
+"name": "GE 버노바",
+"watch": true,
+"asof": "2026-12-15",
+"close": 706.16,
+"rsi": 40.7,
+"disp": 85.1,
+"rs60": -14.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "VST",
+"name": "비스트라",
+"watch": true,
+"asof": "2026-12-15",
+"close": 129.42,
+"rsi": 48.9,
+"disp": 94.5,
+"rs60": 3.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "122640",
+"name": "예스티",
+"watch": true,
+"asof": "2026-12-15",
+"close": 24750.0,
+"rsi": 50.4,
+"disp": 97.1,
+"rs60": 11.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "SCHW",
+"name": "찰스 슈왑",
+"watch": true,
+"asof": "2026-12-15",
+"close": 89.12,
+"rsi": 40.3,
+"disp": 96.5,
+"rs60": -5.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "LPG",
+"name": "도리안 LPG",
+"watch": false,
+"asof": "2026-12-15",
+"close": 42.9,
+"rsi": 34.3,
+"disp": 85.7,
+"rs60": -13.0,
+"groups": [
+{
+"g": "매수·눌림",
+"s": 2,
+"why": [
+"하락 중 · 장기 추세 상승",
+"장기 추세 상승"
+]
+}
+],
+"rng": {
+"buy": {
+"lo": 30.03,
+"hi": 55.77,
+"lo_open": true,
+"hi_open": true
+}
+}
+},
+{
+"code": "BWLP",
+"name": "BW LPG",
+"watch": true,
+"asof": "2026-12-15",
+"close": 20.81,
+"rsi": 35.7,
+"disp": 88.1,
+"rs60": -6.5,
+"groups": [],
+"rng": {}
+},
+{
+"code": "001120",
+"name": "LX인터내셔널",
+"watch": true,
+"asof": "2026-12-15",
+"close": 33900.0,
+"rsi": 43.1,
+"disp": 90.0,
+"rs60": 8.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "017800",
+"name": "현대엘리베이터",
+"watch": true,
+"asof": "2026-12-15",
+"close": 71000.0,
+"rsi": 59.4,
+"disp": 104.9,
+"rs60": 22.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "ECPG",
+"name": "앙코어 캐피털 그룹",
+"watch": true,
+"asof": "2026-12-15",
+"close": 97.27,
+"rsi": 39.6,
+"disp": 94.3,
+"rs60": 9.1,
+"groups": [],
+"rng": {}
+},
+{
+"code": "COHR",
+"name": "코히런트",
+"watch": true,
+"asof": "2026-12-15",
+"close": 251.19,
+"rsi": 54.6,
+"disp": 106.3,
+"rs60": -10.7,
+"groups": [],
+"rng": {}
+},
+{
+"code": "DOW",
+"name": "다우",
+"watch": true,
+"asof": "2026-12-15",
+"close": 25.09,
+"rsi": 23.0,
+"disp": 82.8,
+"rs60": -0.0,
+"groups": [
+{
+"g": "하락",
+"s": 0,
+"why": [
+"싸지만 아직 하락 중 · 장기 추세도 하락"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "ABVX",
+"name": "아비백스 ADR",
+"watch": true,
+"asof": "2026-12-15",
+"close": 77.31,
+"rsi": 46.2,
+"disp": 91.8,
+"rs60": -14.0,
+"groups": [],
+"rng": {}
+},
+{
+"code": "000100",
+"name": "유한양행",
+"watch": true,
+"asof": "2026-12-15",
+"close": 77400.0,
+"rsi": 45.5,
+"disp": 97.8,
+"rs60": 24.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "NET",
+"name": "클라우드플레어",
+"watch": true,
+"asof": "2026-12-15",
+"close": 343.54,
+"rsi": 54.6,
+"disp": 109.1,
+"rs60": 8.9,
+"groups": [
+{
+"g": "보유·조정",
+"s": 0,
+"why": [
+"주·월 정배열, 일봉만 역배열 — 추세 속 쉬어가기(팔 이유 아님)"
+]
+}
+],
+"rng": {}
+},
+{
+"code": "010140",
+"name": "삼성중공업",
+"watch": true,
+"asof": "2026-12-15",
+"close": 15500.0,
+"rsi": 46.3,
+"disp": 94.0,
+"rs60": 1.6,
+"groups": [],
+"rng": {}
+},
+{
+"code": "KNOP",
+"name": "KNOT Offshore Partners Common Units",
+"watch": true,
+"asof": "2026-12-15",
+"close": 9.34,
+"rsi": 49.7,
+"disp": 99.3,
+"rs60": -5.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "MCHP",
+"name": "마이크로칩 테크놀러지",
+"watch": true,
+"asof": "2026-12-15",
+"close": 56.76,
+"rsi": 41.9,
+"disp": 84.4,
+"rs60": -12.9,
+"groups": [],
+"rng": {}
+},
+{
+"code": "RMBS",
+"name": "램버스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 81.81,
+"rsi": 51.8,
+"disp": 96.4,
+"rs60": -4.4,
+"groups": [],
+"rng": {}
+},
+{
+"code": "271560",
+"name": "오리온",
+"watch": true,
+"asof": "2026-12-15",
+"close": 116000.0,
+"rsi": 50.0,
+"disp": 102.1,
+"rs60": 29.2,
+"groups": [],
+"rng": {}
+},
+{
+"code": "GOOGL",
+"name": "알파벳 Class A",
+"watch": true,
+"asof": "2026-12-15",
+"close": 262.57,
+"rsi": 34.1,
+"disp": 87.0,
+"rs60": -14.8,
+"groups": [],
+"rng": {}
+},
+{
+"code": "052400",
+"name": "코나아이",
+"watch": true,
+"asof": "2026-12-15",
+"close": 34450.0,
+"rsi": 78.3,
+"disp": 158.5,
+"rs60": 67.4,
+"groups": [
+{
+"g": "매도·전량",
+"s": 1,
+"why": [
+"과열 · 추세 강함 + 거래량 폭증(12.1배)"
+]
+}
+],
+"rng": {
+"sell": {
+"lo": 32210.75,
+"hi": 44785.0,
+"lo_open": false,
+"hi_open": true
+}
+}
+},
+{
+"code": "494120",
+"name": "큐리오시스",
+"watch": true,
+"asof": "2026-12-15",
+"close": 19030.0,
+"rsi": 79.2,
+"disp": 168.5,
+"rs60": 171.0,
+"groups": [
+{
+"g": "매수보류",
+"s": 0,
+"why": [
+"과열 · 추세 강함 (거래량 폭증 없음)",
+"보유 유지 · 새로 사거나 더 사지 않음"
+]
+}
+],
+"rng": {}
+}
+]
+}
