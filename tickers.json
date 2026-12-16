@@ -423,5 +423,10 @@
   "code": "494120",
   "name": "큐리오시스",
   "watch": true
+ },
+ {
+  "code": "BUG",
+  "name": "Global X Cybersecurity ETF",
+  "watch": true
  }
 ]
