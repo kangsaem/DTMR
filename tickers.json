@@ -438,5 +438,10 @@
   "code": "ANT",
   "name": "앤트로픽",
   "watch": true
+ },
+ {
+  "code": "FDD",
+  "name": "First Trust STOXX European Select Dividend Idx Fd",
+  "watch": true
  }
 ]
