@@ -443,5 +443,10 @@
   "code": "FDD",
   "name": "First Trust STOXX European Select Dividend Idx Fd",
   "watch": true
+ },
+ {
+  "code": "HHH",
+  "name": "하워드 휴스 홀딩스",
+  "watch": true
  }
 ]
